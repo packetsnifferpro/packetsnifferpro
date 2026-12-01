@@ -9,7 +9,7 @@ Based in Fort Worth, TX. I like fixing things, and I like automating the boring 
 
 ## Projects
 - **Multi-monitor wallpapers**: a Windows script that puts a different wallpaper on each screen
-- **Family job board**: a small job board app running on Cloudflare
+- **Kids' daily tasks**: a small website where my kids check off their daily tasks, hosted on Cloudflare
 - **ahadalami.com**: my portfolio, where I write up my projects
 
 ## Find me
