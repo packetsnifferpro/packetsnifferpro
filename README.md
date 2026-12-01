@@ -1,0 +1,17 @@
+# Hi, I'm Ahad 👋
+
+Based in Fort Worth, TX. I like fixing things, and I like automating the boring stuff even more.
+
+## What I do
+- Manage user accounts in Okta and devices with MDM tools
+- CompTIA A+ and Microsoft SC-900 certified, studying for Network+
+- Building a 10-inch home lab rack to practice networking
+
+## Projects
+- **Multi-monitor wallpapers**: a Windows script that puts a different wallpaper on each screen
+- **Family job board**: a small job board app running on Cloudflare
+- **ahadalami.com**: my portfolio, where I write up my projects
+
+## Find me
+- Website: https://ahadalami.com
+- Email: contact@ahadalami.com
