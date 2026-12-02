@@ -14,7 +14,6 @@ Based in Fort Worth, TX. I like fixing things, and I like automating the boring 
 
 ## What I'm into
 - Keeping up with new tech, and learning something new about AI every day
-- Big fan of the Apple ecosystem
 - Trying out open source projects that fit what I do and look interesting to me
 
 ## Find me
